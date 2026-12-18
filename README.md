@@ -1,5 +1,7 @@
-# Token Tunnel — releases
+# General Input for Mac
 
-Signed installers and auto-update manifests for the General Input Token Tunnel desktop app.
+The General Input desktop app for macOS: your General Input workspace in its own window, with meeting recording.
 
-Published automatically by CI (the `Desktop release` workflow in the main app repo). Grab the latest `.dmg` from the [Releases](../../releases) page; installed apps auto-update from `latest-mac.yml`.
+**Download:** https://github.com/Parla-fm/general-input-desktop/releases/latest/download/General-Input.dmg
+
+Installed apps update themselves from this repo's releases. This repo holds only those releases; the app's code lives elsewhere.
